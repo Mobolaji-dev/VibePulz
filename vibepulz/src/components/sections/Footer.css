@@ -1,0 +1,31 @@
+.footer {
+  background-color: var(--color-surface-nav);
+  padding-block: var(--space-6);
+}
+
+.footer__inner {
+  min-height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.footer__text {
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  font-weight: 400;
+  line-height: 1.6;
+  letter-spacing: 0.04em;
+  color: var(--color-ink);
+}
+
+@media (max-width: 767px) {
+  .footer {
+    padding-block: var(--space-6);
+  }
+
+  .footer__text {
+    line-height: 1.55;
+  }
+}

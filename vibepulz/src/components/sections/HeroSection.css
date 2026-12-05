@@ -104,7 +104,7 @@
   left: 24px;
   z-index: 2;
   transform: rotate(-19deg);
-  outline: 2px solid var(--color-surface-tint);
+  border: 2px solid var(--color-surface-tint);
 }
 
 .ticket-card__main {
@@ -276,6 +276,12 @@
 
   .ticket-stage {
     --ticket-scale: 0.72;
+  }
+}
+
+@media (max-width: 1199px) {
+  .ticket-stage {
+    --ticket-scale: 0.65;
   }
 }
 
