@@ -1,0 +1,148 @@
+.navbar {
+  background-color: var(--color-surface-nav);
+}
+
+.navbar__inner {
+  width: 100%;
+  max-width: 1512px;
+  min-height: 88px;
+  margin-inline: auto;
+  padding: var(--space-3) 36px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.navbar__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  flex-shrink: 0;
+}
+
+/* Clearly labeled placeholder until src/assets/logo.svg is provided */
+.navbar__logo-placeholder {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border: 1.5px dashed var(--color-green-600);
+  border-radius: var(--space-2);
+  font-family: var(--font-body);
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1;
+  text-transform: uppercase;
+  color: var(--color-green-600);
+  flex-shrink: 0;
+}
+
+.navbar__wordmark {
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--color-green-600);
+}
+
+.navbar__nav {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+}
+
+.navbar__link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-family: var(--font-body);
+  font-size: var(--text-nav);
+  font-weight: 400;
+  color: var(--color-ink);
+  white-space: nowrap;
+}
+
+@media (hover: hover) {
+  .navbar__link:hover {
+    color: var(--color-green-600);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .navbar__link {
+    transition: color var(--duration-hover) var(--ease-hover);
+  }
+}
+
+.navbar__cta {
+  min-width: 135px;
+  min-height: 50px;
+  padding: var(--space-2) var(--space-5);
+  font-size: var(--text-nav-cta);
+  font-weight: 600;
+  color: var(--color-yellow);
+}
+
+@media (hover: hover) {
+  .navbar__cta:hover {
+    color: var(--color-yellow);
+  }
+}
+
+@media (max-width: 767px) {
+  .navbar__inner {
+    min-height: 68px;
+    padding: var(--space-2) var(--container-padding-mobile);
+    gap: var(--space-2);
+  }
+
+  .navbar__brand {
+    gap: var(--space-1);
+  }
+
+  .navbar__logo-placeholder {
+    width: 22px;
+    height: 22px;
+    font-size: 7px;
+    border-radius: 6px;
+  }
+
+  .navbar__wordmark {
+    font-size: 1.0625rem;
+  }
+
+  .navbar__nav {
+    gap: var(--space-3);
+  }
+
+  .navbar__link {
+    font-size: 0.8125rem;
+    padding-inline: var(--space-1);
+  }
+
+  .navbar__cta {
+    min-width: auto;
+    min-height: 44px;
+    padding: var(--space-2) var(--space-3);
+    font-size: 0.8125rem;
+  }
+}
+
+@media (max-width: 410px) {
+  .navbar__nav {
+    gap: var(--space-2);
+  }
+
+  .navbar__link {
+    font-size: 0.75rem;
+    padding-inline: 2px;
+  }
+
+  .navbar__cta {
+    padding: var(--space-2) var(--space-3);
+    font-size: 0.75rem;
+  }
+}

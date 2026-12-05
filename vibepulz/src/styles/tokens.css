@@ -1,0 +1,61 @@
+/* Design tokens from vibe_design.md */
+
+:root {
+  /* Colors */
+  --color-ink: #042013;
+  --color-green-600: #0a5c36;
+  --color-green-800: #084529;
+  --color-surface-tint: #e7efeb;
+  --color-surface-nav: #dae7e1;
+  --color-white: #ffffff;
+  --color-yellow: #ffc300;
+  --color-border-soft: #b3ccc1;
+
+  /* Font families */
+  --font-heading: 'Bricolage Grotesque', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Type scale */
+  --text-h1: clamp(3rem, 0.9rem + 6.45vw, 7rem); /* 48px -> 112px */
+  --text-h2: clamp(2.25rem, 1.61rem + 2.52vw, 4rem); /* 36px -> 64px */
+  --text-h2-cta: clamp(2.5rem, 1.96rem + 2.16vw, 4rem); /* 40px -> 64px */
+  --text-h3-why: clamp(1.375rem, 1.24rem + 0.54vw, 1.75rem); /* 22px -> 28px */
+  --text-process-num: 3rem; /* 48px */
+  --text-process-title: clamp(1.375rem, 1.28rem + 0.36vw, 1.625rem); /* 22px -> 26px */
+  --text-event-title: clamp(1.5rem, 1.32rem + 0.72vw, 2rem); /* 24px -> 32px */
+  --text-lead: clamp(0.9375rem, 0.82rem + 0.45vw, 1.25rem); /* 15px -> 20px */
+  --text-body: clamp(0.9375rem, 0.87rem + 0.27vw, 1.125rem); /* 15px -> 18px */
+  --text-nav: 1.25rem; /* 20px */
+  --text-button: 1.25rem; /* 20px */
+  --text-nav-cta: 1.125rem; /* 18px */
+  --text-badge: 1rem; /* 16px */
+  --text-chip: 0.8125rem; /* 13px */
+
+  /* Spacing scale (px: 4, 8, 12, 16, 24, 32, 48, 64, 80) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 80px;
+
+  /* Layout */
+  --container-max: 1440px;
+  --container-padding-desktop: 60px;
+  --container-padding-mobile: 16px;
+
+  /* Radius */
+  --radius-pill: 9999px;
+  --radius-card: 16px;
+  --radius-inner: 12px;
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-hover: ease;
+  --duration-reveal-desktop: 600ms;
+  --duration-reveal-mobile: 500ms;
+  --duration-hover: 200ms;
+}
