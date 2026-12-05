@@ -1,5 +1,5 @@
 import Reveal from '../ui/Reveal';
-import './WhySection.css';
+import '../../styles/sections/WhySection.css';
 
 const WHY_ITEMS = [
   {

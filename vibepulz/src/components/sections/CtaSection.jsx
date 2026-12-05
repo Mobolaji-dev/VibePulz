@@ -1,6 +1,6 @@
 import Button from '../ui/Button';
 import Reveal from '../ui/Reveal';
-import './CtaSection.css';
+import '../../styles/sections/CtaSection.css';
 
 /**
  * Dark-green conversion band with app store download links.

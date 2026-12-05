@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { EVENT_FILTERS, EVENTS, filterEvents } from '../../data/events';
 import EventCard from '../ui/EventCard';
 import Reveal from '../ui/Reveal';
-import './EventsSection.css';
+import '../../styles/sections/EventsSection.css';
 
 /**
  * Available campus events section with client-side category chip filtering.

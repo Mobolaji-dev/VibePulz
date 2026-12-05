@@ -1,5 +1,5 @@
 import Button from '../ui/Button';
-import './NavBar.css';
+import '../../styles/sections/NavBar.css';
 
 /**
  * Top navigation bar with brand logo placeholder, section anchor links, and primary app CTA.

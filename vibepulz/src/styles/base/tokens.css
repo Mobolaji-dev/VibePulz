@@ -46,6 +46,8 @@
   --container-max: 1440px;
   --container-padding-desktop: 60px;
   --container-padding-mobile: 16px;
+  --nav-max-width: 1512px;
+  --nav-padding-desktop: 36px;
 
   /* Radius */
   --radius-pill: 9999px;

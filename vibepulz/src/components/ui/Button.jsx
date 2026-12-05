@@ -1,4 +1,4 @@
-import './Button.css';
+import '../../styles/components/Button.css';
 
 /**
  * Shared button/link control supporting primary, outline, yellow, and light variants.

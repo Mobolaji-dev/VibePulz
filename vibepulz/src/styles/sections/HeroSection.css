@@ -205,64 +205,6 @@
   color: var(--color-ink);
 }
 
-/* Hero entrance and idle ticket float (only when reduced motion is not set) */
-@media (prefers-reduced-motion: no-preference) {
-  .hero-enter {
-    animation: heroFadeUp var(--duration-reveal-desktop) var(--ease-out-expo) both;
-    animation-delay: var(--enter-delay, 0ms);
-  }
-
-  .hero__tickets-entrance {
-    animation: heroTicketsSlide 800ms var(--ease-out-expo) 300ms both;
-  }
-
-  .hero__tickets-float {
-    animation: heroTicketsFloat 7s ease-in-out 1100ms infinite alternate;
-  }
-}
-
-@keyframes heroFadeUp {
-  from {
-    opacity: 0;
-    transform: translateY(24px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-@keyframes heroFadeUpMobile {
-  from {
-    opacity: 0;
-    transform: translateY(16px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-@keyframes heroTicketsSlide {
-  from {
-    opacity: 0;
-    transform: translateX(48px);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
-}
-
-@keyframes heroTicketsFloat {
-  from {
-    transform: translateY(0);
-  }
-  to {
-    transform: translateY(-8px);
-  }
-}
-
 @media (max-width: 1439px) {
   .ticket-stage {
     --ticket-scale: 0.85;
@@ -345,13 +287,6 @@
 
   .ticket-stage {
     --ticket-scale: 0.62;
-  }
-}
-
-@media (max-width: 767px) and (prefers-reduced-motion: no-preference) {
-  .hero-enter {
-    animation-name: heroFadeUpMobile;
-    animation-duration: var(--duration-reveal-mobile);
   }
 }
 

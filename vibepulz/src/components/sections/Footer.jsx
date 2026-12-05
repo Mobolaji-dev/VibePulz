@@ -1,4 +1,4 @@
-import './Footer.css';
+import '../../styles/sections/Footer.css';
 
 /**
  * Static disclaimer footer at the bottom of the landing page.

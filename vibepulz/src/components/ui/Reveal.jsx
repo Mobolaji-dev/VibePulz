@@ -1,5 +1,4 @@
 import { useInView } from '../../hooks/useInView';
-import './Reveal.css';
 
 /**
  * Wraps section content below the hero to fade upward once when scrolled into view.

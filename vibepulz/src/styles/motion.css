@@ -1,0 +1,107 @@
+/* Shared scroll reveal, hero entrance, filter fade, float, keyframes, and reduced-motion rules */
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Scroll reveal (sections after the hero) */
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition:
+      opacity var(--duration-reveal-desktop) var(--ease-out-expo),
+      transform var(--duration-reveal-desktop) var(--ease-out-expo);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+
+  .reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* Hero load-in entrance and ticket idle float */
+  .hero-enter {
+    animation: heroFadeUp var(--duration-reveal-desktop) var(--ease-out-expo) both;
+    animation-delay: var(--enter-delay, 0ms);
+  }
+
+  .hero__tickets-entrance {
+    animation: heroTicketsSlide 800ms var(--ease-out-expo) 300ms both;
+  }
+
+  .hero__tickets-float {
+    animation: heroTicketsFloat 7s ease-in-out 1100ms infinite alternate;
+  }
+
+  /* Event filter remount transition */
+  .event-card--filter-enter {
+    animation: eventFilterFade 250ms var(--ease-out-expo) both;
+  }
+}
+
+@media (max-width: 767px) and (prefers-reduced-motion: no-preference) {
+  .reveal {
+    transform: translateY(16px);
+    transition-duration: var(--duration-reveal-mobile);
+    transition-delay: 0ms;
+  }
+
+  .hero-enter {
+    animation-name: heroFadeUpMobile;
+    animation-duration: var(--duration-reveal-mobile);
+  }
+}
+
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heroFadeUpMobile {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heroTicketsSlide {
+  from {
+    opacity: 0;
+    transform: translateX(48px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes heroTicketsFloat {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes eventFilterFade {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

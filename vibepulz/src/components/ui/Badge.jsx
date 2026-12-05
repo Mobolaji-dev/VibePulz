@@ -1,4 +1,4 @@
-import './Badge.css';
+import '../../styles/components/Badge.css';
 
 /**
  * Yellow pill badge used above section headings.

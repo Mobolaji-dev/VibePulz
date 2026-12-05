@@ -105,26 +105,11 @@
   .event-card {
     transition: transform var(--duration-hover) var(--ease-hover);
   }
-
-  .event-card--filter-enter {
-    animation: eventFilterFade 250ms var(--ease-out-expo) both;
-  }
 }
 
 @media (prefers-reduced-motion: no-preference) and (hover: hover) {
   .event-card:hover {
     transform: translateY(-4px);
-  }
-}
-
-@keyframes eventFilterFade {
-  from {
-    opacity: 0;
-    transform: translateY(8px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
   }
 }
 

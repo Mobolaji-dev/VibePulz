@@ -1,6 +1,6 @@
 import Badge from '../ui/Badge';
 import Button from '../ui/Button';
-import './HeroSection.css';
+import '../../styles/sections/HeroSection.css';
 
 const SAMPLE_TICKETS = [
   {

@@ -1,4 +1,4 @@
-import './EventCard.css';
+import '../../styles/components/EventCard.css';
 
 /**
  * Event card displaying a 3:2 poster (or labeled placeholder), category tag, title, date, and price.

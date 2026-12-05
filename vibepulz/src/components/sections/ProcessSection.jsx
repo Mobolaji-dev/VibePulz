@@ -1,6 +1,6 @@
 import Badge from '../ui/Badge';
 import Reveal from '../ui/Reveal';
-import './ProcessSection.css';
+import '../../styles/sections/ProcessSection.css';
 
 const PROCESS_STEPS = [
   {
